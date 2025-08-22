@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - Car Rental</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #1abc9c;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    header nav a:hover {
+      color: #333;
+    }
+
+    /* Dashboard Welcome */
+    .welcome {
+      text-align: center;
+      padding: 30px;
+      background: white;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .welcome h1 {
+      margin-bottom: 10px;
+      color: #1abc9c;
+    }
+
+    /* Car List */
+    .car-section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .car-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+      color: #2c3e50;
+    }
+
+    .car-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .car-card {
+      background: #fff;
+      width: 300px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .car-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .car-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .car-info h3 {
+      margin-bottom: 10px;
+      color: #1abc9c;
+    }
+
+    .car-info p {
+      margin: 5px 0;
+    }
+
+    .book-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #1abc9c;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .book-btn:hover {
+      background: #16a085;
+    }
+
+    /* Footer */
+    footer {
+      background: #1abc9c;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">🚗 CarRental</div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="#">My Bookings</a>
+      <a href="logout.html">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Welcome -->
+  <section class="welcome">
+    <h1>Welcome, User!</h1>
+    <p>Select from a wide range of cars available for rent across India.</p>
+  </section>
+
+  <!-- Cars Available -->
+  <section class="car-section">
+    <h2>Available Cars</h2>
+    <div class="car-container">
+      
+      <!-- Car 1 -->
+      <div class="car-card">
+        <img src="https://imgd.aeplcdn.com/600x337/n/cw/ec/110593/alto-k10-exterior-right-front-three-quarter-10.jpeg" alt="Maruti Suzuki Alto">
+        <div class="car-info">
+          <h3>Maruti Suzuki Alto</h3>
+          <p>₹200/hr | ₹1200/day</p>
+          <p>Fuel: Petrol | Seats: 4</p>
+          <a href="#" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Car 2 -->
+      <div class="car-card">
+        <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Scorpio-N/10823/1656503895678/front-left-side-47.jpg" alt="Mahindra Scorpio">
+        <div class="car-info">
+          <h3>Mahindra Scorpio</h3>
+          <p>₹500/hr | ₹3000/day</p>
+          <p>Fuel: Diesel | Seats: 7</p>
+          <a href="#" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Car 3 -->
+      <div class="car-card">
+        <img src="https://imgd.aeplcdn.com/600x337/n/cw/ec/140323/innova-crysta-exterior-right-front-three-quarter-2.jpeg" alt="Toyota Innova Crysta">
+        <div class="car-info">
+          <h3>Toyota Innova Crysta</h3>
+          <p>₹700/hr | ₹4500/day</p>
+          <p>Fuel: Diesel | Seats: 7</p>
+          <a href="#" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Car 4 -->
+      <div class="car-card">
+        <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Harrier/12054/1730190140267/front-left-side-47.jpg" alt="Tata Harrier">
+        <div class="car-info">
+          <h3>Tata Harrier</h3>
+          <p>₹650/hr | ₹4000/day</p>
+          <p>Fuel: Diesel | Seats: 5</p>
+          <a href="#" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Car 5 -->
+      <div class="car-card">
+        <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Creta/12345/1682935301732/front-left-side-47.jpg" alt="Hyundai Creta">
+        <div class="car-info">
+          <h3>Hyundai Creta</h3>
+          <p>₹400/hr | ₹2500/day</p>
+          <p>Fuel: Petrol | Seats: 5</p>
+          <a href="#" class="book-btn">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 CarRental Company | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
